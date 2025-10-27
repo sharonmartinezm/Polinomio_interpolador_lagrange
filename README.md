@@ -1,2 +1,0 @@
-# Polinomio_interpolador_lagrange
-Polinomio Interpolador de Lagrange
